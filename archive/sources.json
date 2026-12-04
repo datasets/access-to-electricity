@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=1990:2100",
+    "file": "wdi-EG.ELC.ACCS.ZS.json",
+    "retrieved": "2026-12-04",
+    "bytes": 160199,
+    "sha256": "c85425275c029eb5b0485a461054e77fceab5e04952e1731f6684bf95c16ea69",
+    "note": "8005 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.UR.ZS?format=json&per_page=20000&date=1990:2100",
+    "file": "wdi-EG.ELC.ACCS.UR.ZS.json",
+    "retrieved": "2026-12-04",
+    "bytes": 160334,
+    "sha256": "8391b4532f2b9e4ee5a9eeeceaf93c1cc223163dc751f97e4b75d2d686cf1caa",
+    "note": "7976 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.RU.ZS?format=json&per_page=20000&date=1990:2100",
+    "file": "wdi-EG.ELC.ACCS.RU.ZS.json",
+    "retrieved": "2026-12-04",
+    "bytes": 153327,
+    "sha256": "97cf68337211c3d54bd56af88afb53c5d6db79a5e656a6db2422ef59c26615c0",
+    "note": "7593 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/EG.CFT.ACCS.ZS?format=json&per_page=20000&date=1990:2100",
+    "file": "wdi-EG.CFT.ACCS.ZS.json",
+    "retrieved": "2026-12-04",
+    "bytes": 110456,
+    "sha256": "dcbbf5e9124cc79cc50e9c02c111a08f693b74c4d0e8065832d0b9b27afb354f",
+    "note": "5900 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=20000&date=1990:2100",
+    "file": "wdi-SP.POP.TOTL.json",
+    "retrieved": "2026-12-04",
+    "bytes": 202152,
+    "sha256": "de1c2c29074e72e50e658cf29baab237f7d3b37cb49d2e6252b59ea57242a24e",
+    "note": "9396 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+    "file": "wdi-countries.json",
+    "retrieved": "2026-12-04",
+    "bytes": 31174,
+    "sha256": "daf0138d2f13074295f6560d21c3a5400a83b6b8fa7299b8bca78b55578305fb",
+    "note": "296 economies and aggregates"
+  },
+  {
+    "url": "https://ghoapi.azureedge.net/api/PHE_HHAIR_PROP_POP_CLEAN_FUELS",
+    "file": "who-gho-clean-cooking.json",
+    "retrieved": "2026-12-04",
+    "bytes": 2169849,
+    "sha256": "2b53c84ee2d870dda5958a303ebefcdd27121f6c11a369658f1ad10124062e5c",
+    "note": "14625 country and global rows of 16800; compact fields"
+  },
+  {
+    "url": "https://datacatalog.worldbank.org/public-licenses",
+    "file": "worldbank-public-licenses.html",
+    "retrieved": "2026-12-04",
+    "bytes": 16448,
+    "sha256": "b8a7d187e2c1fcdbf864ae05d806e06565dce761a9372aabd8a175228f9cdc12",
+    "note": "script blocks emptied"
+  },
+  {
+    "url": "https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators",
+    "file": "worldbank-wdi-catalog.html",
+    "retrieved": "2026-12-04",
+    "bytes": 48307,
+    "sha256": "bb60c26be7d22f448ddf39c755f979b4077abd946e5da3bca64f04fb9e064658",
+    "note": "script blocks emptied"
+  },
+  {
+    "url": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions",
+    "file": "who-data-terms.html",
+    "retrieved": "2026-12-04",
+    "bytes": 169564,
+    "sha256": "cb83888961349c4adcbadf090cd01210fbd239a831b8cddfc52e1452a6947f7b",
+    "note": "script blocks emptied"
+  },
+  {
+    "url": "https://www.who.int/about/policies/publishing/copyright",
+    "file": "who-copyright.html",
+    "retrieved": "2026-12-04",
+    "bytes": 174975,
+    "sha256": "fda60a6b31ffce8e68de9971435610538c6ca296ab0a4a890b9e1b1c246a9622",
+    "note": "script blocks emptied"
+  }
+]

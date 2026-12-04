@@ -1,0 +1,47 @@
+# Re-fetches the World Bank WDI indicators (electricity access, population) and WHO's GHO clean
+# cooking indicator and rebuilds data/*.csv. Both update about once a year (the World Bank when a
+# new Tracking SDG7 report is out); this runs monthly (9th, UTC). When the data changed it pushes
+# a review branch and opens an issue instead of committing to main, because README.md and the
+# datapackage.json descriptions and chart labels quote dated figures. The fetch fails loudly on
+# any HTTP error or short download, and the build fails, and nothing is pushed, if the shape of
+# either source changes.
+name: update
+on:
+  schedule:
+    - cron: "23 6 9 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch World Bank and WHO data
+        run: node scripts/fetch.mjs
+      - name: Build CSVs
+        run: node scripts/build.mjs
+      - name: If the data changed, push a review branch and open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Data unchanged; nothing to do"
+            exit 0
+          fi
+          branch="refresh/$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data/ archive/
+          git commit -m "Rebuild from new World Bank and WHO data"
+          git push origin "$branch"
+          git diff --stat HEAD~1 -- data/ > /tmp/stat.txt
+          gh issue create --title "New access-to-electricity data on $branch" --body "The monthly refresh found changed World Bank or WHO data and pushed it to \`$branch\`. Before merging: update README.md (lede, What stands out, the regional table, caveats), the datapackage.json description and view titles, descriptions and label annotations (years, latest values), and MIN_LAST_YEAR in scripts/build.mjs, and fact-check any changed headline number. Diff: $(cat /tmp/stat.txt)"
