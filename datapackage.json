@@ -18,12 +18,12 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "World Bank Group data licence: Creative Commons Attribution 4.0 International, with additional World Bank terms (electricity access and population)",
+      "title": "Creative Commons Attribution 4.0 International (World Bank)",
       "path": "https://datacatalog.worldbank.org/public-licenses"
     },
     {
       "name": "WHO data terms",
-      "title": "WHO terms and conditions of use for data compilations, aggregations, evaluations and analyses (clean cooking)",
+      "title": "WHO terms of use for data",
       "path": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions"
     }
   ],
